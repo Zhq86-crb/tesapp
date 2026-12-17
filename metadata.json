@@ -1,0 +1,6 @@
+{
+  "name": "INVENTORY REMPAH",
+  "description": "Sistem manajemen inventori, FEFO, scan picker, kasbon, penggajian, dan akuntansi berpasangan untuk usaha rempah bubuk.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
